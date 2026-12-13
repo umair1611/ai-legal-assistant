@@ -54,7 +54,7 @@ flowchart LR
 2. **The law library.** Pages split by title, chapter and article, then indexed on the server in runs that can stop and resume.
 3. **Features.** Templates, credits, the document editor, writing style, scanned documents.
 4. **Testing with a lawyer.** The client's lawyer tested real cases in rounds. I reproduced each finding, fixed it and added tests.
-5. **Running it.** Deployment on a Linux server, nightly backups with a restore check, and request and search records that show why an answer came out the way it did.
+5. **Running it.** Deployment on a Linux server, nightly backups, a script that test-restores them, and request and search records that show why an answer came out the way it did.
 
 Features came with automated tests and, where one was needed, a versioned database change. I worked with AI coding agents and checked the result in the real app.
 
