@@ -2,7 +2,7 @@
 
 A Windows desktop app for lawyers: ask a legal question, review a contract or draft a document. Every answer lists the laws, rulings and articles it came from. The AI model runs on the project's own server, so questions and documents are never sent to an outside AI service.
 
-I built it between June and October 2026 for a client in Peru: the desktop app, the server, the search and the deployment.
+This app is developed by me, Umair Ahmed, with requirements given by Mr. Minaro, the end user of the product.
 
 ![A legal answer with its sources](images/answer-with-sources.png)
 
@@ -53,10 +53,10 @@ flowchart LR
 1. **Core first.** Sign-in, projects, conversations, upload a file and ask about it. A working app early, then improvements on top.
 2. **The law library.** Pages split by title, chapter and article, then indexed on the server in runs that can stop and resume.
 3. **Features.** Templates, credits, the document editor, writing style, scanned documents.
-4. **Testing with a lawyer.** The client's lawyer tested real cases in rounds. I reproduced each finding, fixed it and added tests.
+4. **Testing with the end user.** Real cases were tested in rounds. I reproduced each finding, fixed it and added tests.
 5. **Running it.** Deployment on a Linux server, nightly backups, a script that test-restores them, and request and search records that show why an answer came out the way it did.
 
-Features came with automated tests and, where one was needed, a versioned database change. I worked with AI coding agents and checked the result in the real app.
+Features came with automated tests and, where one was needed, a versioned database change.
 
 ## Technology
 
@@ -78,10 +78,6 @@ Features came with automated tests and, where one was needed, a versioned databa
 | Searchable passages | 305,381 |
 | Automated tests | 1,025 |
 | Lines of TypeScript, without tests | about 24,600 |
-
-## About this repository
-
-This was client work, so the repository shows the product, its design and how it was built, not the source code. The client's name is replaced in the pictures, and the people and companies in them are made up. I am happy to show the app and walk through the code in a call.
 
 ## Contact
 
